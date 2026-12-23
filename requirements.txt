@@ -1,0 +1,15 @@
+decorator
+ipython
+ipywidgets
+jupyter
+matplotlib
+networkx
+numpy
+openpyxl
+pandas
+plotly
+psycopg2-binary
+requests
+scikit-learn
+scipy
+seaborn
